@@ -166,3 +166,31 @@ Tabel PRODUK (A)     INNER JOIN     Tabel KATEGORI (B)
 ```
 
 Hasil: Hanya produk yang `id_kategori`-nya ada di tabel KATEGORI.
+
+---
+
+## 🔗 Bonus: INNER JOIN dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan katalog produk dalam format `'Nama Produk [Kategori] - Rp XXXXX'` menggunakan `CONCAT()` dan `INNER JOIN`.
+
+### Petunjuk:
+- Gunakan `INNER JOIN` untuk menggabungkan tabel PRODUK dan KATEGORI
+- Gunakan `CONCAT()` untuk format nama produk, kategori, dan harga
+- Gunakan `FORMAT()` untuk format harga dengan pemisah ribuan
+- Urutkan dengan `ORDER BY KATEGORI.nama_kategori, PRODUK.nama_produk`
+- Buat alias kolom dengan nama `Katalog_Produk`
+
+### ✅ Output yang Diharapkan:
+
+| Katalog_Produk |
+|---|
+| Buku SQL Dasar [Buku] - Rp 120,000 |
+| Headphone Bluetooth [Elektronik] - Rp 450,000 |
+| Laptop Gaming [Elektronik] - Rp 15,000,000 |
+| Mouse Wireless [Elektronik] - Rp 250,000 |
+| Kaos Polos [Fashion] - Rp 75,000 |
+| Celana Jeans [Fashion] - Rp 350,000 |
+| Tas Ransel [Fashion] - Rp 275,000 |
+| Kopi Arabica 250gr [Makanan] - Rp 85,000 |

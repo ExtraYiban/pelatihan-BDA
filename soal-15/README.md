@@ -76,3 +76,26 @@ WHERE PESANAN.status = 'Selesai';
 ```
 
 Filter dengan `WHERE` dilakukan **setelah** JOIN, bukan sebelumnya.
+
+---
+
+## 🔗 Bonus: Menggabungkan Kolom dengan CONCAT() pada JOIN
+
+**Soal Bonus:**
+
+Tampilkan informasi pelanggan dalam format `'Nama (Email)'` menggunakan `CONCAT()` dan hanya untuk pesanan yang selesai, dengan alias `Info_Pelanggan`.
+
+### Petunjuk:
+- Gunakan `INNER JOIN` untuk menggabungkan PELANGGAN dan PESANAN
+- Gunakan `WHERE PESANAN.status = 'Selesai'` untuk filter pesanan yang selesai
+- Gunakan `CONCAT()` untuk menggabungkan nama_pelanggan dan email dengan format `'Nama (Email)'`
+- Tampilkan kolom Info_Pelanggan dan total_bayar
+- Urutkan dengan `ORDER BY PESANAN.tanggal_pesanan`
+- Buat alias kolom untuk hasil concatenate dengan nama `Info_Pelanggan`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Pelanggan | total_bayar |
+|---|---|
+| Andi Pratama (andi@email.com) | 15250000.00 |
+| Andi Pratama (andi@email.com) | 120000.00 |

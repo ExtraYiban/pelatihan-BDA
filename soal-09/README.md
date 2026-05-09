@@ -64,3 +64,27 @@ Gunakan database `latihan_db` yang telah dibuat sebelumnya. Pastikan tabel `MAHA
 - NIM yang > 2409106007 adalah: 2409106008, 2409106009, 2409106010
 
 
+---
+
+## 🔗 Bonus: Subquery dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan mahasiswa yang lebih baru dari Kevin Wijaya dalam format `'Nama [NIM]'` menggunakan `CONCAT()` dan subquery.
+
+### Petunjuk:
+- Gunakan subquery untuk mencari NIM Kevin Wijaya
+- Gunakan kondisi `WHERE NIM > (subquery)` untuk filter mahasiswa yang lebih baru
+- Gunakan `CONCAT()` untuk format output
+- Urutkan hasil dengan `ORDER BY NIM`
+- Buat alias kolom dengan nama `Info_Mahasiswa`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Mahasiswa |
+|---|
+| Gita Nirmala [2409106008] |
+| Ika Puspita [2409106009] |
+| Joko Susilo [2409106010] |
+
+

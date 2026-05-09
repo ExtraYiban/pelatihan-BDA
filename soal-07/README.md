@@ -61,3 +61,26 @@ Gunakan database `latihan_db` yang telah dibuat sebelumnya. Pastikan tabel `KELA
 - **KLS-04**: Kode_MK = MK-301 ✓ DAN Kapasitas = 38 > 35 ✓ (masuk kedua kriteria)
 
 
+---
+
+## 🔗 Bonus: IN Operator dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan kelas dengan Kode_MK `'MK-101'` atau `'MK-301'` dalam format `'Kode_Kelas: XXXX (Kapasitas: YY)'` menggunakan `CONCAT()` dan `IN`.
+
+### Petunjuk:
+- Gunakan fungsi `CONCAT()` untuk menggabungkan kolom dan teks
+- Gunakan operator `IN` untuk filter Kode_MK
+- Urutkan hasil dengan `ORDER BY Kode_Kelas`
+- Buat alias kolom dengan nama `Info_Kelas`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Kelas |
+|---|
+| Kode_Kelas: KLS-01 (Kapasitas: 35) |
+| Kode_Kelas: KLS-03 (Kapasitas: 20) |
+| Kode_Kelas: KLS-04 (Kapasitas: 38) |
+
+

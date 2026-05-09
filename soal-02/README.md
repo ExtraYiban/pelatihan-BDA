@@ -69,3 +69,27 @@ Setelah itu, **tampilkan isi tabel setelah insert** untuk verifikasi data baru s
 | **2409106099** | **Rina Susanti** | **Teknologi Informasi** | **Sistem Informasi** |
 
 
+---
+
+## 🔗 Bonus: Insert dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Setelah insert data Rina Susanti, tampilkan semua mahasiswa dari Program Studi `'Sistem Informasi'` dalam format `'Nama - Jurusan'` menggunakan `CONCAT()`.
+
+### Petunjuk:
+- Gunakan fungsi `CONCAT()` untuk menggabungkan kolom Nama dan Jurusan
+- Filter dengan `WHERE Program_Studi = 'Sistem Informasi'`
+- Urutkan hasil dengan `ORDER BY Nama`
+- Buat alias kolom dengan nama `Info_Mahasiswa`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Mahasiswa |
+|---|
+| Citra Dewi - Teknologi Informasi |
+| Fani Rahmawati - Teknologi Informasi |
+| Joko Susilo - Teknologi Informasi |
+| Rina Susanti - Teknologi Informasi |
+
+

@@ -129,4 +129,26 @@ INSERT INTO REGISTRASI_KELAS VALUES
 | 2409106007 | Kevin Wijaya | Teknologi Informasi | Informatika |
 | 2409106009 | Ika Puspita | Teknologi Informasi | Informatika |
 
+---
+
+## 🔗 Bonus: Menampilkan Data dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan data mahasiswa Program Studi `'Informatika'` dalam format `'NIM: XXXX | Nama: YYYY'` menggunakan `CONCAT()` dengan alias `Info_Mahasiswa`.
+
+### Petunjuk:
+- Gunakan fungsi `CONCAT()` untuk menggabungkan kolom NIM dan Nama
+- Gunakan `WHERE` untuk filter Program_Studi = 'Informatika'
+- Buat alias kolom dengan nama `Info_Mahasiswa`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Mahasiswa |
+|---|
+| NIM: 2409106001 \| Nama: Andi Pratama |
+| NIM: 2409106004 \| Nama: Dina Marlina |
+| NIM: 2409106007 \| Nama: Kevin Wijaya |
+| NIM: 2409106009 \| Nama: Ika Puspita |
+
 

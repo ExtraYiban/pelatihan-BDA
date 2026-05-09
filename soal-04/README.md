@@ -60,4 +60,28 @@ Setelah delete, tampilkan isi tabel `REGISTRASI_KELAS` untuk verifikasi bahwa da
 
 *Baris dengan `NIM = '2409106004'` sudah tidak ada*
 
+---
+
+## 🔗 Bonus: Delete dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Setelah delete, tampilkan daftar registrasi kelas yang masih aktif dengan format `'NIM - Kode_Kelas'` menggunakan `CONCAT()`.
+
+### Petunjuk:
+- Gunakan fungsi `CONCAT()` untuk menggabungkan kolom NIM dan Kode_Kelas
+- Filter dengan `WHERE Status = 'Aktif'`
+- Urutkan hasil dengan `ORDER BY NIM`
+- Buat alias kolom dengan nama `Registrasi_Aktif`
+
+### ✅ Output yang Diharapkan (Setelah Delete):
+
+| Registrasi_Aktif |
+|---|
+| 2409106001 - KLS-01 |
+| 2409106001 - KLS-03 |
+| 2409106002 - KLS-02 |
+| 2409106007 - KLS-04 |
+| 2409106009 - KLS-04 |
+
 

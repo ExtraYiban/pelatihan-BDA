@@ -80,3 +80,31 @@ Tabel PRODUK (Kiri)          Tabel KATEGORI (Kanan)
 ```
 
 **COALESCE()** atau **IFNULL()** berguna untuk mengubah NULL menjadi nilai default.
+
+---
+
+## 🔗 Bonus: LEFT JOIN dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan semua produk dengan format `'Produk: XXXX | Kategori: YYYY | Stok: ZZ'` menggunakan `CONCAT()` dan `LEFT JOIN`. Jika tidak ada kategori, tampilkan `'Tanpa Kategori'`.
+
+### Petunjuk:
+- Gunakan `LEFT JOIN` untuk menampilkan semua produk
+- Gunakan `IFNULL()` atau `COALESCE()` untuk handle kategori NULL
+- Gunakan `CONCAT()` untuk menggabungkan data
+- Urutkan dengan kategori terlebih dahulu, kemudian nama produk
+- Buat alias kolom dengan nama `Info_Produk_Lengkap`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Produk_Lengkap |
+|---|
+| Produk: Buku SQL Dasar \| Kategori: Buku \| Stok: 15 |
+| Produk: Headphone Bluetooth \| Kategori: Elektronik \| Stok: 0 |
+| Produk: Laptop Gaming \| Kategori: Elektronik \| Stok: 5 |
+| Produk: Mouse Wireless \| Kategori: Elektronik \| Stok: 20 |
+| Produk: Kaos Polos \| Kategori: Fashion \| Stok: 50 |
+| Produk: Celana Jeans \| Kategori: Fashion \| Stok: 30 |
+| Produk: Tas Ransel \| Kategori: Fashion \| Stok: 12 |
+| Produk: Kopi Arabica 250gr \| Kategori: Makanan \| Stok: 100 |

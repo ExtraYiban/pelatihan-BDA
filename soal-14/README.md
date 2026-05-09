@@ -84,3 +84,28 @@ GROUP BY K.id_kategori, K.nama_kategori;
 ```
 
 Kedua cara menghasilkan output yang sama, tetapi `LEFT JOIN` dengan urutan KATEGORI di depan lebih intuitif.
+
+---
+
+## 🔗 Bonus: RIGHT JOIN dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan kategori dan jumlah produknya dalam format `'Kategori: XXXX (Total Produk: YY)'` menggunakan `CONCAT()` dan `RIGHT JOIN`.
+
+### Petunjuk:
+- Gunakan `RIGHT JOIN` untuk menampilkan semua kategori
+- Gunakan `COUNT()` untuk menghitung jumlah produk per kategori
+- Gunakan `GROUP BY` untuk mengelompokkan per kategori
+- Gunakan `CONCAT()` untuk format output
+- Urutkan dengan `ORDER BY KATEGORI.nama_kategori`
+- Buat alias kolom dengan nama `Kategori_Dengan_Stok`
+
+### ✅ Output yang Diharapkan:
+
+| Kategori_Dengan_Stok |
+|---|
+| Kategori: Buku (Total Produk: 1) |
+| Kategori: Elektronik (Total Produk: 3) |
+| Kategori: Fashion (Total Produk: 3) |
+| Kategori: Makanan (Total Produk: 1) |

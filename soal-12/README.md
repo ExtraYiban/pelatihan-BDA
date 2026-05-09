@@ -102,3 +102,31 @@ INNER JOIN TABEL_D ON TABEL_C.id = TABEL_D.id_c
 ```
 
 **Urutan JOIN Penting:** Harus mengikuti foreign key relationship untuk mendapatkan hasil yang benar.
+
+---
+
+## 🔗 Bonus: Multi-Table JOIN dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan detail pesanan dalam format `'Pelanggan: XXXX | Produk: YYYY | Qty: ZZ | Subtotal: Rp WWWW'` menggunakan `CONCAT()`.
+
+### Petunjuk:
+- Gunakan 4 tabel: PELANGGAN, PESANAN, DETAIL_PESANAN, PRODUK
+- Gunakan `INNER JOIN` untuk menggabungkan semua tabel
+- Gunakan `CONCAT()` untuk menggabungkan data dengan pemisah
+- Gunakan `FORMAT()` untuk format harga
+- Urutkan dengan `ORDER BY PESANAN.id_pesanan, PRODUK.nama_produk`
+- Buat alias kolom dengan nama `Detail_Pesanan_Lengkap`
+
+### ✅ Output yang Diharapkan:
+
+| Detail_Pesanan_Lengkap |
+|---|
+| Pelanggan: Andi Pratama \| Produk: Laptop Gaming \| Qty: 1 \| Subtotal: Rp 15,000,000 |
+| Pelanggan: Andi Pratama \| Produk: Mouse Wireless \| Qty: 1 \| Subtotal: Rp 250,000 |
+| Pelanggan: Budi Santoso \| Produk: Celana Jeans \| Qty: 1 \| Subtotal: Rp 350,000 |
+| Pelanggan: Budi Santoso \| Produk: Kaos Polos \| Qty: 1 \| Subtotal: Rp 75,000 |
+| Pelanggan: Citra Dewi \| Produk: Kopi Arabica 250gr \| Qty: 1 \| Subtotal: Rp 85,000 |
+| Pelanggan: Andi Pratama \| Produk: Buku SQL Dasar \| Qty: 1 \| Subtotal: Rp 120,000 |
+| Pelanggan: Dina Marlina \| Produk: Celana Jeans \| Qty: 1 \| Subtotal: Rp 350,000 |

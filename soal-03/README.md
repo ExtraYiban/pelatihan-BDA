@@ -55,3 +55,27 @@ Setelah update, tampilkan data mahasiswa dengan `NIM = '2409106004'` untuk verif
 | 2409106004 | **Dina Marlina S.Kom** | Teknologi Informasi | Informatika |
 
 
+---
+
+## 🔗 Bonus: Update dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan semua mahasiswa dengan format `'Nama (NIM)'` menggunakan `CONCAT()` dari Program Studi `'Informatika'` untuk melihat perubahan yang telah dilakukan.
+
+### Petunjuk:
+- Gunakan fungsi `CONCAT()` untuk menggabungkan kolom Nama dan NIM
+- Filter dengan `WHERE Program_Studi = 'Informatika'`
+- Urutkan hasil dengan `ORDER BY Nama`
+- Buat alias kolom dengan nama `Info_Mahasiswa`
+
+### ✅ Output yang Diharapkan (Setelah Update):
+
+| Info_Mahasiswa |
+|---|
+| Andi Pratama (2409106001) |
+| Dina Marlina S.Kom (2409106004) |
+| Ika Puspita (2409106009) |
+| Kevin Wijaya (2409106007) |
+
+

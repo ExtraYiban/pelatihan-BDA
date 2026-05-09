@@ -100,3 +100,34 @@ CASE
     ELSE 'Habis'
 END
 ```
+
+---
+
+## 🔗 Bonus: CASE + CONCAT dengan Format Output
+
+**Soal Bonus:**
+
+Tampilkan produk dengan status ketersediaan dalam format yang lebih detail: `'Produk: XXXX [Kategori] - Status: YYY (Stok: ZZ unit)'` menggunakan `CONCAT()` dan `CASE`.
+
+### Petunjuk:
+- Gunakan `LEFT JOIN` untuk menggabungkan PRODUK dan KATEGORI
+- Gunakan `CASE` untuk menentukan status:
+  - 'Tersedia Banyak' jika stok >= 50
+  - 'Tersedia Terbatas' jika stok > 0 dan < 50
+  - 'Habis' jika stok = 0
+- Gunakan `CONCAT()` untuk menggabungkan semua informasi
+- Urutkan dengan `ORDER BY PRODUK.stok DESC`
+- Buat alias kolom dengan nama `Status_Produk_Lengkap`
+
+### ✅ Output yang Diharapkan:
+
+| Status_Produk_Lengkap |
+|---|
+| Produk: Kopi Arabica 250gr [Makanan] - Status: Tersedia Banyak (Stok: 100 unit) |
+| Produk: Kaos Polos [Fashion] - Status: Tersedia Banyak (Stok: 50 unit) |
+| Produk: Celana Jeans [Fashion] - Status: Tersedia Terbatas (Stok: 30 unit) |
+| Produk: Mouse Wireless [Elektronik] - Status: Tersedia Terbatas (Stok: 20 unit) |
+| Produk: Buku SQL Dasar [Buku] - Status: Tersedia Terbatas (Stok: 15 unit) |
+| Produk: Tas Ransel [Fashion] - Status: Tersedia Terbatas (Stok: 12 unit) |
+| Produk: Laptop Gaming [Elektronik] - Status: Tersedia Terbatas (Stok: 5 unit) |
+| Produk: Headphone Bluetooth [Elektronik] - Status: Habis (Stok: 0 unit) |

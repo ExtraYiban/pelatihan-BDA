@@ -108,3 +108,30 @@ PELANGGAN (kiri)      PESANAN (kanan)
 ```
 
 **LEFT JOIN + RIGHT JOIN = FULL OUTER JOIN**
+
+---
+
+## 🔗 Bonus: FULL OUTER JOIN Simulasi dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan master pelanggan dan pesanan dalam format `'Pelanggan: XXXX | Pesanan ID: YY | Total: Rp ZZZ'` menggunakan `CONCAT()` dan `UNION`.
+
+### Petunjuk:
+- Buat 2 query terpisah dengan LEFT JOIN dan RIGHT JOIN
+- Gunakan `UNION` untuk menggabungkan hasil
+- Gunakan `IFNULL()` untuk handle NULL values
+- Gunakan `CONCAT()` dan `FORMAT()` untuk format output
+- Urutkan hasil akhir
+- Buat alias kolom dengan nama `Master_Pelanggan_Pesanan`
+
+### ✅ Output yang Diharapkan:
+
+| Master_Pelanggan_Pesanan |
+|---|
+| Pelanggan: Andi Pratama \| Pesanan ID: 1 \| Total: Rp 15,250,000 |
+| Pelanggan: Andi Pratama \| Pesanan ID: 4 \| Total: Rp 120,000 |
+| Pelanggan: Budi Santoso \| Pesanan ID: 2 \| Total: Rp 425,000 |
+| Pelanggan: Citra Dewi \| Pesanan ID: 3 \| Total: Rp 85,000 |
+| Pelanggan: Dina Marlina \| Pesanan ID: 5 \| Total: Rp 350,000 |
+| Pelanggan: Eko Saputra \| Pesanan ID: Belum Ada \| Total: Rp - |

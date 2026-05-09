@@ -59,3 +59,29 @@ Gunakan database `latihan_db` yang telah dibuat sebelumnya. Pastikan tabel `MAHA
 | 2409106009 | Ika Puspita | Teknologi Informasi | Informatika |
 
 
+---
+
+## 🔗 Bonus: LIKE dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan mahasiswa yang namanya berakhiran dengan huruf `'a'` dalam format `'Nama [NIM]'` menggunakan `CONCAT()` dan `LIKE`.
+
+### Petunjuk:
+- Gunakan fungsi `CONCAT()` untuk menggabungkan kolom Nama dan NIM
+- Gunakan `LIKE '%a'` untuk filter nama yang berakhiran 'a'
+- Urutkan hasil dengan `ORDER BY Nama`
+- Buat alias kolom dengan nama `Info_Mahasiswa`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Mahasiswa |
+|---|
+| Andi Pratama [2409106001] |
+| Citra Dewi [2409106003] |
+| Dina Marlina [2409106004] |
+| Fani Rahmawati [2409106006] |
+| Gita Nirmala [2409106008] |
+| Ika Puspita [2409106009] |
+
+

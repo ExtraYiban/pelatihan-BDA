@@ -55,3 +55,27 @@ Gunakan database `latihan_db` yang telah dibuat sebelumnya. Pastikan tabel `KELA
 4. **20** (KLS-03) - Kapasitas terkecil
 
 
+---
+
+## 🔗 Bonus: ORDER BY dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Urutkan kelas berdasarkan kapasitas menurun, dan tampilkan dalam format `'KLS: XXXX | Kapasitas: YY'` menggunakan `CONCAT()`.
+
+### Petunjuk:
+- Gunakan fungsi `CONCAT()` untuk menggabungkan kolom dan teks
+- Urutkan dengan `ORDER BY Kapasitas DESC`
+- Jika kapasitas sama, urutkan `Kode_Kelas ASC`
+- Buat alias kolom dengan nama `Info_Kelas`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Kelas |
+|---|
+| KLS: KLS-02 \| Kapasitas: 45 |
+| KLS: KLS-04 \| Kapasitas: 38 |
+| KLS: KLS-01 \| Kapasitas: 35 |
+| KLS: KLS-03 \| Kapasitas: 20 |
+
+

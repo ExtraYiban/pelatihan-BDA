@@ -56,4 +56,31 @@ Gunakan database `latihan_db` yang telah dibuat sebelumnya. Pastikan tabel `MAHA
 
 *Catatan: Urutan mungkin berbeda tergantung order data di database*
 
+---
+
+## 🔗 Bonus: Menggabungkan Kolom dengan CONCAT()
+
+**Apa itu CONCAT?**
+`CONCAT()` adalah fungsi untuk menggabungkan (concatenate) dua atau lebih nilai string menjadi satu string.
+
+**Soal Bonus:**
+
+Tampilkan daftar `Jurusan` yang unik, tetapi tampilkan dalam format `Jurusan - Program_Studi` menggunakan `CONCAT()` dengan alias `Info_Jurusan`.
+
+### Petunjuk:
+- Gunakan `DISTINCT` untuk menghilangkan duplikat
+- Gunakan `CONCAT()` untuk menggabungkan kolom Jurusan dan Program_Studi dengan pemisah `' - '`
+- Urutkan hasil dengan `ORDER BY Info_Jurusan`
+- Buat alias kolom dengan nama `Info_Jurusan`
+
+### ✅ Output yang Diharapkan:
+
+| Info_Jurusan |
+|---|
+| Teknik Elektro - Teknik Elektro |
+| Teknik Mesin - Teknik Mesin |
+| Teknik Sipil - Teknik Sipil |
+| Teknologi Informasi - Informatika |
+| Teknologi Informasi - Sistem Informasi |
+
 

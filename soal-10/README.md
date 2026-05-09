@@ -66,4 +66,28 @@ Gunakan database `latihan_db` yang telah dibuat sebelumnya. Pastikan tabel `REGI
 - Hasil gabungan (UNION): 4 baris, semua unik
 - Catatan: NIM 2409106001 juga terdaftar di KLS-03, tapi di soal ini hanya mencari KLS-01 dan KLS-04
 
+---
+
+## 🔗 Bonus: Menggabungkan Kolom dengan CONCAT() pada UNION
+
+**Soal Bonus:**
+
+Gabungkan daftar `NIM` dari kelas `'KLS-01'` dan `'KLS-04'`, tetapi tampilkan dalam format `'NIM-XXXX'` menggunakan `CONCAT()` dengan alias `Nomor_Identitas`.
+
+### Petunjuk:
+- Gunakan dua query SELECT terpisah dengan kondisi WHERE berbeda
+- Gunakan `CONCAT()` untuk menambahkan prefix `'NIM-'` di depan setiap NIM
+- Gunakan `UNION` untuk menggabungkan kedua hasil
+- Gunakan alias yang sama untuk kedua SELECT: `Nomor_Identitas`
+- Urutkan hasil dengan `ORDER BY Nomor_Identitas`
+
+### ✅ Output yang Diharapkan:
+
+| Nomor_Identitas |
+|---|
+| NIM-2409106001 |
+| NIM-2409106004 |
+| NIM-2409106007 |
+| NIM-2409106009 |
+
 

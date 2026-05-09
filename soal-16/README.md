@@ -92,3 +92,29 @@ ORDER BY total_belanja DESC;
 - `AVG()` → Rata-rata
 - `MAX()` → Nilai maksimal
 - `MIN()` → Nilai minimal
+
+---
+
+## 🔗 Bonus: JOIN + GROUP BY dengan Format CONCAT()
+
+**Soal Bonus:**
+
+Tampilkan top customer dalam format `'Pelanggan: XXXX | Dari: YYYY | Total Belanja: Rp ZZZZ'` menggunakan `CONCAT()`, `INNER JOIN`, dan `GROUP BY`.
+
+### Petunjuk:
+- Gunakan `INNER JOIN` untuk menggabungkan PELANGGAN dan PESANAN
+- Gunakan `SUM()` untuk total belanja per pelanggan
+- Gunakan `GROUP BY` untuk mengelompokkan per pelanggan
+- Gunakan `CONCAT()` dan `FORMAT()` untuk format output
+- Gunakan `IFNULL()` untuk handle kota NULL
+- Urutkan dengan `ORDER BY SUM(PESANAN.total_bayar) DESC`
+- Buat alias kolom dengan nama `Top_Customer`
+
+### ✅ Output yang Diharapkan:
+
+| Top_Customer |
+|---|
+| Pelanggan: Andi Pratama \| Dari: Jakarta \| Total Belanja: Rp 15,370,000 |
+| Pelanggan: Budi Santoso \| Dari: Surabaya \| Total Belanja: Rp 425,000 |
+| Pelanggan: Dina Marlina \| Dari: Jakarta \| Total Belanja: Rp 350,000 |
+| Pelanggan: Citra Dewi \| Dari: Bandung \| Total Belanja: Rp 85,000 |
